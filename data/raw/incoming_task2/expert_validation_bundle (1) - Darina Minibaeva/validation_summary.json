@@ -1,0 +1,26 @@
+{
+  "total_edges": 50,
+  "decided_edges": 23,
+  "accepted_edges": 18,
+  "rejected_edges": 5,
+  "uncertain_edges": 0,
+  "needs_time_fix_edges": 0,
+  "needs_evidence_fix_edges": 0,
+  "added_edges": 0,
+  "severity_violation_edges": 0,
+  "high_hypothesis_relevance_edges": 0,
+  "multimodal_needs_fix_edges": 0,
+  "temporal_corrections": 0,
+  "active_filters": {
+    "importance_threshold": 0.0,
+    "exclusion_rules": {
+      "paper_ids": [],
+      "titles": [],
+      "source_refs": [],
+      "match_substrings": [],
+      "url_substrings": [],
+      "max_year": null
+    }
+  },
+  "export_dir": "runs/task2_validation/minibaeva_darina_el_darovna__48d0e7f3be94/expert_validation"
+}

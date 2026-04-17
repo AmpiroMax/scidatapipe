@@ -1,0 +1,201 @@
+artifact_version: 2
+topic: NLP to LLP
+domain: Q30642
+cutoff_year: 2025
+papers:
+- id: https://en.wikipedia.org/wiki/Word2vec
+  year: 2013
+  title: Word2vec
+- id: https://en.wikipedia.org/wiki/Seq2seq
+  year: 2014
+  title: Seq2seq
+- id: https://en.wikipedia.org/wiki/Attention_%28machine_learning%29
+  year: 2014
+  title: Attention (machine learning)
+- id: https://en.wikipedia.org/wiki/Attention_Is_All_You_Need
+  year: 2017
+  title: Attention Is All You Need
+- id: https://en.wikipedia.org/wiki/Transformer_%28deep_learning%29
+  year: 2017
+  title: Transformer (deep learning)
+- id: https://en.wikipedia.org/wiki/BERT_%28language_model%29
+  year: 2018
+  title: BERT (language model)
+- id: https://en.wikipedia.org/wiki/GPT-3
+  year: 2020
+  title: GPT-3
+- id: https://en.wikipedia.org/wiki/Large_language_model
+  year: 2022
+  title: Large language model
+steps:
+- step_id: 1
+  claim: Word2vec introduced dense vector representations of words, enabling semantic
+    relationships between words to be learned from text corpora.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Word2vec
+    snippet_or_summary: Word2vec is a technique for natural language processing that
+      produces word embeddings by training shallow neural networks on large text corpora.
+      These embeddings capture semantic relationships between words by representing
+      them as vectors in a continuous space.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Introduced by Tomas Mikolov and colleagues at Google in 2013.
+  inference: If words can be represented as vectors capturing semantic meaning, neural
+    models can operate on sequences of word vectors instead of raw text.
+  next_question: How can models transform sequences of word vectors into meaningful
+    outputs such as translated or generated sentences?
+- step_id: 2
+  claim: Sequence-to-sequence models enable neural networks to transform one sequence
+    into another, such as translating sentences between languages.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Seq2seq
+    snippet_or_summary: Sequence-to-sequence learning is a framework where a neural
+      network maps an input sequence to an output sequence. It is widely used in tasks
+      such as machine translation, summarization, and dialogue systems.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Popularized by the paper "Sequence to Sequence Learning with Neural Networks"
+      (Sutskever et al., 2014).
+  inference: If models can map sequences of vectors to new sequences, they can perform
+    complex NLP tasks like translation or summarization.
+  next_question: How can models better capture important parts of long sequences during
+    sequence transformation?
+- step_id: 3
+  claim: Attention mechanisms allow neural networks to focus on the most relevant
+    parts of an input sequence when generating outputs.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Attention_(machine_learning)
+    snippet_or_summary: Attention is a technique in neural networks that dynamically
+      weights different parts of the input when producing an output, allowing models
+      to focus on the most relevant information.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Introduced in neural machine translation by Bahdanau et al. in 2014.
+  inference: If models can selectively attend to relevant tokens in a sequence, they
+    can handle long inputs more effectively.
+  next_question: Can an architecture be built where attention becomes the central
+    mechanism instead of recurrent networks?
+- step_id: 4
+  claim: The transformer architecture replaces recurrent neural networks with self-attention
+    mechanisms for sequence modeling.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Attention_Is_All_You_Need
+    snippet_or_summary: The paper "Attention Is All You Need" introduced the transformer
+      architecture, which relies entirely on attention mechanisms to model relationships
+      between elements in a sequence.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Published by Vaswani et al. in 2017 and introduced the transformer architecture.
+  inference: If attention alone can model relationships within sequences, neural architectures
+    can scale more efficiently than recurrent models.
+  next_question: How did the transformer architecture become the dominant model for
+    natural language processing tasks?
+- step_id: 5
+  claim: Transformers became the dominant neural architecture for many NLP tasks due
+    to their efficiency and scalability.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Transformer_(deep_learning)
+    snippet_or_summary: The transformer is a deep learning architecture that uses
+      self-attention mechanisms to process sequences in parallel, enabling efficient
+      training on large datasets.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Transformers replaced recurrent models in many NLP applications.
+  inference: If transformers can efficiently process large text datasets, they can
+    be scaled to train large language models.
+  next_question: What types of transformer-based architectures emerged for different
+    NLP objectives?
+- step_id: 6
+  claim: BERT introduced bidirectional transformer encoders for deep contextual understanding
+    of language.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/BERT_(language_model)
+    snippet_or_summary: BERT is a transformer-based language model designed to understand
+      the context of words in a sentence by considering both left and right context
+      simultaneously.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Developed by Google in 2018.
+  inference: If transformers can be trained bidirectionally, models can achieve strong
+    performance in language understanding tasks.
+  next_question: Can transformer models also generate coherent text rather than only
+    understanding it?
+- step_id: 7
+  claim: GPT-3 demonstrated that large autoregressive transformer models can generate
+    human-like text.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/GPT-3
+    snippet_or_summary: GPT-3 is an autoregressive language model that uses deep transformer
+      networks to generate text and perform a wide range of language tasks.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Developed by OpenAI and published in 2020.
+  inference: If transformer models can generate coherent text at scale, they can serve
+    as general-purpose language models.
+  next_question: How are large transformer models categorized and studied as a new
+    class of AI systems?
+- step_id: 8
+  claim: Large language models are transformer-based neural networks trained on massive
+    text datasets to perform diverse language tasks.
+  sources:
+  - type: text
+    source: https://en.wikipedia.org/wiki/Large_language_model
+    snippet_or_summary: Large language models are neural networks with billions or
+      trillions of parameters trained on vast text corpora to understand and generate
+      natural language.
+  conditions:
+    system: unknown
+    environment: unknown
+    protocol: unknown
+    notes: Modern LLMs are typically based on transformer architectures.
+  inference: The development of word embeddings, sequence models, attention mechanisms,
+    and transformers culminated in modern large language models.
+  next_question: none
+edges:
+- - 1
+  - 2
+- - 2
+  - 3
+- - 3
+  - 4
+- - 4
+  - 5
+- - 5
+  - 6
+- - 5
+  - 7
+- - 6
+  - 8
+- - 7
+  - 8
+generated_at: '2026-03-15T13:15:36Z'
+expert:
+  last_name: Гусаров
+  first_name: Матвей
+  patronymic: Михайлович
+  full_name: Гусаров Матвей Михайлович
+  latin_full_name: Gusarov Matvei Mikhailovich
+  latin_slug: gusarov_matvei_mikhailovich
+artifact_hash: 9fd8433215ad
+submission_id: gusarov_matvei_mikhailovich__9fd8433215ad
